@@ -1,0 +1,6 @@
+@Bacon_Prueba_Tecnica_HostAddress = http://localhost:5160
+
+GET {{Bacon_Prueba_Tecnica_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
