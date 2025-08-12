@@ -140,8 +140,8 @@ MONGO_DB_NAME=bd-name
 
 ## Endpoints disponibles
 
-- **POST** `/api/auth/register` - Registro de usuario
-- **POST** `/api/auth/login` - Login de usuario
-- **POST** `/api/auth/logout` - Logout de usuario
+- **POST** `/api/user/register` - Registro de usuario
+- **POST** `/api/user/login` - Login de usuario
+- **POST** `/api/user/logout` - Logout de usuario
 - **POST** `/api/pokemon/add` - Agregar pokémon (requiere autenticación)
 - **GET** `/api/pokemon/inventory` - Obtener inventario (requiere autenticación)
